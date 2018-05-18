@@ -16,11 +16,11 @@ A general client side flow is:
 * Actions on the pages result in more API calls, or transitions to other pages via new routes.
 * Some actions may pop up Bootstrap modals.
 
-# 3rd-party Client components
+== 3rd-party Client components ==
 
 The key 3rd-party component we use is [Sentry](https://sentry.io/), which allows us to capture client side errors.
 
-# Mobile apps
+== Mobile apps ==
 
 The "Freegle" and "ModTools" mobile apps are based on the master code in the "mobile" and "modtools" branches. Each branch keeps up to date with the master code while maintaining the differences required to run as an app.
 
